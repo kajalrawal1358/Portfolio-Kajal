@@ -1,0 +1,87 @@
+/* ==========================================================================
+   EXPERIENCE PAGE — Leadership cards
+   ========================================================================== */
+
+.exp-list { display: flex; flex-direction: column; gap: var(--space-lg); }
+
+.edu-duration {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-faint);
+  background: rgba(255,255,255,0.04);
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--glass-border);
+  white-space: nowrap;
+  height: fit-content;
+}
+
+.exp-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  overflow: hidden;
+}
+.exp-card.reverse { grid-template-columns: 1fr 300px; }
+.exp-card.reverse .exp-media { order: 2; }
+
+.exp-media {
+  position: relative;
+  min-height: 280px;
+  overflow: hidden;
+}
+.exp-media img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform var(--dur-slow) var(--ease-out);
+}
+.exp-card:hover .exp-media img { transform: scale(1.06); }
+.exp-media::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(10,11,20,0.15), rgba(10,11,20,0.55));
+}
+.exp-card.reverse .exp-media::after {
+  background: linear-gradient(-90deg, rgba(10,11,20,0.15), rgba(10,11,20,0.55));
+}
+.exp-badge {
+  position: absolute;
+  top: 16px; left: 16px;
+  z-index: 2;
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  background: rgba(10,11,20,0.55);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--glass-border);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--accent-glow);
+  font-size: 1.2rem;
+}
+
+.exp-body { padding: var(--space-lg); }
+.exp-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.3rem;
+}
+.exp-role-titles { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.exp-org { color: var(--text-muted); font-size: var(--fs-sm); margin-bottom: 0.8rem; }
+.exp-body p.desc { margin-bottom: var(--space-sm); }
+
+.skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: var(--space-sm); }
+.skill-tag {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-pill);
+  background: rgba(124,92,255,0.1);
+  border: 1px solid var(--glass-border-strong);
+  color: var(--accent-glow);
+}
+
+@media (max-width: 800px) {
+  .exp-card, .exp-card.reverse { grid-template-columns: 1fr; }
+  .exp-card.reverse .exp-media { order: 0; }
+  .exp-media { min-height: 200px; }
+}

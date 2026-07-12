@@ -1,0 +1,100 @@
+/* ==========================================================================
+   ANIMATIONS
+   ========================================================================== */
+
+/* Scroll reveal (driven by IntersectionObserver toggling .in-view) */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+}
+[data-reveal].in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+[data-reveal="fade"] { transform: none; }
+[data-reveal-delay="1"] { transition-delay: 0.08s; }
+[data-reveal-delay="2"] { transition-delay: 0.16s; }
+[data-reveal-delay="3"] { transition-delay: 0.24s; }
+[data-reveal-delay="4"] { transition-delay: 0.32s; }
+
+/* Typing animation cursor */
+.type-cursor {
+  display: inline-block;
+  width: 3px;
+  margin-left: 3px;
+  background: var(--accent-glow);
+  animation: blink 0.9s step-end infinite;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Floating shapes */
+.float-shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  animation: floatY 7s ease-in-out infinite;
+  opacity: 0.5;
+}
+@keyframes floatY {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-26px) translateX(10px); }
+}
+
+/* Signature circuit-thread line (hero background motif) */
+.thread-svg path {
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  animation: threadDraw 3.2s var(--ease-out) forwards;
+}
+.thread-svg circle {
+  opacity: 0;
+  animation: nodeIn 0.5s ease-out forwards;
+}
+@keyframes threadDraw { to { stroke-dashoffset: 0; } }
+@keyframes nodeIn { to { opacity: 1; } }
+
+/* Hero entrance sequence */
+.hero-enter {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroIn 0.9s var(--ease-out) forwards;
+}
+@keyframes heroIn { to { opacity: 1; transform: translateY(0); } }
+
+/* Gradient text shimmer (used sparingly, once per page max) */
+@keyframes shimmer {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* Scroll indicator */
+.scroll-indicator {
+  width: 22px; height: 36px;
+  border: 1.5px solid var(--text-faint);
+  border-radius: var(--radius-pill);
+  display: flex;
+  justify-content: center;
+  padding-top: 6px;
+}
+.scroll-indicator::after {
+  content: '';
+  width: 3px; height: 7px;
+  border-radius: 2px;
+  background: var(--accent-glow);
+  animation: scrollDot 1.6s ease-in-out infinite;
+}
+@keyframes scrollDot {
+  0% { transform: translateY(0); opacity: 1; }
+  70% { transform: translateY(10px); opacity: 0; }
+  100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
+  .float-shape, .thread-svg path, .thread-svg circle, .hero-enter, .scroll-indicator::after { animation: none; opacity: 1; }
+  .thread-svg path { stroke-dashoffset: 0; }
+}

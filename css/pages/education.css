@@ -1,0 +1,94 @@
+/* ==========================================================================
+   EDUCATION PAGE — Timeline
+   ========================================================================== */
+
+.timeline {
+  position: relative;
+  max-width: 760px;
+  margin: 0 auto;
+  padding-left: 48px;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 14px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent-blue), var(--accent-violet) 50%, transparent 100%);
+  opacity: 0.4;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: var(--space-lg);
+}
+.timeline-item:last-child { margin-bottom: 0; }
+
+.timeline-dot {
+  position: absolute;
+  left: -48px;
+  top: 28px;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: var(--bg-surface-raised);
+  border: 1px solid var(--glass-border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--accent-glow);
+  z-index: 2;
+}
+.timeline-dot::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px solid var(--accent-violet);
+  opacity: 0;
+  transition: opacity var(--dur-med);
+}
+.timeline-item.in-view .timeline-dot::after { opacity: 0.35; }
+
+.edu-card {
+  padding: var(--space-md) var(--space-lg);
+}
+.edu-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+.edu-duration {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-faint);
+  background: rgba(255,255,255,0.04);
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--glass-border);
+  white-space: nowrap;
+}
+.edu-card h3 { margin: 0; }
+.edu-org { color: var(--text-muted); font-size: var(--fs-sm); margin-bottom: 0.7rem; }
+.edu-meta {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--glass-border);
+}
+.edu-meta-item { display: flex; flex-direction: column; }
+.edu-meta-item span:first-child { font-size: var(--fs-xs); color: var(--text-faint); font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.05em; }
+.edu-meta-item span:last-child { font-family: var(--font-display); font-weight: 600; color: var(--accent-glow); font-size: var(--fs-md); }
+
+@media (max-width: 600px) {
+  .timeline { padding-left: 38px; }
+  .timeline-dot { left: -38px; width: 26px; height: 26px; }
+  .edu-card { padding: var(--space-md); }
+}

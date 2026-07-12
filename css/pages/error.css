@@ -1,0 +1,29 @@
+/* ==========================================================================
+   404 PAGE
+   ========================================================================== */
+
+.error-page {
+  min-height: calc(100vh - 200px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: calc(var(--nav-height) + var(--space-xl)) var(--space-md) var(--space-xl);
+  position: relative;
+  overflow: hidden;
+}
+.error-code {
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 18vw, 10rem);
+  font-weight: 700;
+  line-height: 1;
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  position: relative;
+}
+.error-page h2 { margin-top: var(--space-sm); }
+.error-page p { max-width: 420px; margin: var(--space-sm) auto var(--space-lg); }
+.error-actions { display: flex; gap: 0.9rem; flex-wrap: wrap; justify-content: center; }

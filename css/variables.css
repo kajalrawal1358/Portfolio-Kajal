@@ -1,0 +1,82 @@
+/* ==========================================================================
+   DESIGN TOKENS — Kajal Rawal Portfolio
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --bg-void: #0A0B14;
+  --bg-surface: #12141F;
+  --bg-surface-raised: #171A28;
+  --glass-fill: rgba(23, 26, 40, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-border-strong: rgba(124, 92, 255, 0.35);
+
+  /* Accents */
+  --accent-violet: #7C5CFF;
+  --accent-violet-dim: #5B3FCB;
+  --accent-blue: #3B8AF2;
+  --accent-glow: #A78BFA;
+  --gradient-signature: linear-gradient(135deg, #3B8AF2 0%, #7C5CFF 55%, #A78BFA 100%);
+  --gradient-text: linear-gradient(90deg, #8FB8FF 0%, #B8A4FF 100%);
+
+  /* Text */
+  --text-primary: #F1F1F8;
+  --text-secondary: #C7C8DA;
+  --text-muted: #8A8CA5;
+  --text-faint: #565877;
+
+  /* Semantic */
+  --success: #4ADE80;
+  --danger: #FF6B6B;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', 'Clash Display', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.5rem;
+  --fs-xl: 2rem;
+  --fs-2xl: 2.75rem;
+  --fs-3xl: 3.75rem;
+  --fs-4xl: 5rem;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 9rem;
+
+  /* Radius & shadow */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+  --shadow-glow: 0 8px 40px rgba(124, 92, 255, 0.25);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.35);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 0.2s;
+  --dur-med: 0.45s;
+  --dur-slow: 0.8s;
+
+  --nav-height: 76px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --fs-3xl: 2.5rem;
+    --fs-4xl: 3rem;
+    --fs-2xl: 2rem;
+    --space-3xl: 5rem;
+    --space-2xl: 3.5rem;
+    --nav-height: 64px;
+  }
+}

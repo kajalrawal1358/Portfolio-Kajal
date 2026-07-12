@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kajal Rawal — Frontend Developer & AI Enthusiast</title>
+<meta name="description" content="Kajal Rawal — Computer Science & Engineering (AI) student, Frontend Developer, and AI enthusiast. Explore projects, certifications, and experience.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%237C5CFF%22>K</text></svg>">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Bootstrap grid/utilities -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+<!-- Custom -->
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/pages/home.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loading-screen">
+  <div class="loader-mark">
+    <span>INITIALIZING PORTFOLIO</span>
+    <div class="loader-bar"></div>
+  </div>
+</div>
+
+<!-- Cursor Glow -->
+<div id="cursor-glow"></div>
+
+<!-- Scroll Progress -->
+<div id="scroll-progress"></div>
+
+<!-- Navbar -->
+<header class="site-nav">
+  <div class="container-narrow">
+    <a href="index.html" class="brand">Kajal<span>.</span>Rawal</a>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav-links" class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="education.html">Education</a>
+      <a href="experience.html">Experience</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="contact.html" class="nav-cta">Contact Me</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg">
+    <svg class="thread-svg" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M -20 550 C 150 500, 220 620, 380 520 S 620 380, 760 430 S 950 300, 1020 200"
+            fill="none" stroke="url(#threadGrad)" stroke-width="1.5"/>
+      <defs>
+        <linearGradient id="threadGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#3B8AF2"/>
+          <stop offset="100%" stop-color="#A78BFA"/>
+        </linearGradient>
+      </defs>
+      <circle cx="380" cy="520" r="4" fill="#A78BFA" style="animation-delay:0.9s"/>
+      <circle cx="760" cy="430" r="4" fill="#3B8AF2" style="animation-delay:1.6s"/>
+      <circle cx="1020" cy="200" r="4" fill="#A78BFA" style="animation-delay:2.3s"/>
+    </svg>
+    <span class="float-shape" style="width:120px;height:120px;top:18%;left:8%;background:radial-gradient(circle,#3B8AF2,transparent 70%);animation-delay:0s;"></span>
+    <span class="float-shape" style="width:180px;height:180px;bottom:12%;left:12%;background:radial-gradient(circle,#7C5CFF,transparent 70%);animation-delay:1.5s;"></span>
+    <span class="float-shape" style="width:90px;height:90px;top:30%;right:14%;background:radial-gradient(circle,#A78BFA,transparent 70%);animation-delay:2.5s;"></span>
+  </div>
+
+  <div class="container-narrow hero-inner">
+    <div class="hero-copy hero-enter">
+      <p class="eyebrow">B.Tech CSE (AI) · GL Bajaj Institute of Technology & Management</p>
+      <h1 class="mt-3">Hi, I'm <span class="gradient-text">Kajal Rawal</span></h1>
+      <p class="hero-role">I'm a <span id="typing-target"></span><span class="type-cursor">&nbsp;</span></p>
+      <p class="hero-intro">
+        I build clean, responsive web experiences and explore how AI can solve real problems —
+        from a Gemini-powered coding assistant to a machine-learning spam detector. Currently
+        sharpening both my frontend craft and my understanding of applied AI.
+      </p>
+      <div class="hero-ctas">
+        <a href="projects.html" class="btn btn-primary"><i class="bi bi-grid-1x2"></i> View Projects</a>
+        <a href="resume/Kajal_Rawal_Resume.pdf" download class="btn btn-ghost"><i class="bi bi-download"></i> Download Resume</a>
+        <a href="contact.html" class="btn btn-ghost"><i class="bi bi-chat-dots"></i> Contact Me</a>
+      </div>
+      <div class="social-row mt-4">
+        <a class="social-icon" href="https://github.com/kajalrawal1358" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a class="social-icon" href="https://www.linkedin.com/in/kajal-rawal-7582482a4" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a class="social-icon" href="https://leetcode.com/u/kajalrawal0023/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="bi bi-code-square"></i></a>
+        <a class="social-icon" href="https://snapchat.com/t/oxeqo7cj" target="_blank" rel="noopener" aria-label="Snapchat"><i class="bi bi-snapchat"></i></a>
+        <a class="social-icon" href="mailto:kajalrawal1358@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-portrait hero-enter" style="animation-delay:0.15s">
+      <div class="portrait-frame">
+        <img src="images/profile.jpg" alt="Kajal Rawal">
+      </div>
+      <div class="portrait-stat glass-card">
+        <span class="stat-num">5</span>
+        <span class="stat-label">Projects Built</span>
+      </div>
+      <div class="portrait-stat glass-card portrait-stat--alt">
+        <span class="stat-num">7</span>
+        <span class="stat-label">Certifications</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span class="scroll-indicator"></span>
+  </div>
+</section>
+
+<!-- ============ QUICK STRIP ============ -->
+<section class="section strip-section" data-reveal>
+  <div class="container-narrow strip-grid">
+    <div class="strip-item">
+      <span class="strip-num">7.75</span>
+      <span class="strip-label">Current CGPA</span>
+    </div>
+    <div class="strip-item">
+      <span class="strip-num">3</span>
+      <span class="strip-label">Leadership Roles</span>
+    </div>
+    <div class="strip-item">
+      <span class="strip-num">2027</span>
+      <span class="strip-label">Graduating</span>
+    </div>
+    <div class="strip-item">
+      <span class="strip-num">AI</span>
+      <span class="strip-label">Specialization</span>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container-narrow">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="brand">Kajal<span>.</span>Rawal</a>
+        <p class="mt-2" style="max-width:320px;">CSE (AI) student and frontend developer, building thoughtful interfaces and exploring applied AI.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="social-row">
+        <a class="social-icon" href="https://github.com/kajalrawal1358" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a class="social-icon" href="https://www.linkedin.com/in/kajal-rawal-7582482a4" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a class="social-icon" href="https://leetcode.com/u/kajalrawal0023/" target="_blank" rel="noopener" aria-label="LeetCode"><i class="bi bi-code-square"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Kajal Rawal. All rights reserved.</span>
+      <span>Built with HTML, CSS & JavaScript</span>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="js/main.js"></script>
+<script src="js/typing.js"></script>
+</body>
+</html>
